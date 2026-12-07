@@ -1,6 +1,6 @@
 # ARC-Runner-Image fuer Online-Karting-League
 #
-# Basis: offizielles Runner-Image (Ubuntu 24.04 "noble") Version 2.338.2 (sha256-6d0b2d80d80f143f77dcb676e50920100bbb547e39e883454d57f45ab8c31300).
+# Basis: offizielles Runner-Image (Ubuntu 24.04 "noble") Version 2.338.2
 # Darauf kommen die System-Pakete und Bibliotheken, die GitHub auf seinen
 # ubuntu-24.04-Runnern installiert. Die Paketlisten stammen aus
 # actions/runner-images: images/ubuntu/toolsets/toolset-2404.json
@@ -10,7 +10,7 @@
 # (Node, Python-Versionen, Java, .NET, Go, Ruby, Android ...), Browser,
 # Datenbanken. Die kommen per setup-*-Action oder als Service-Container.
 
-FROM ghcr.io/actions/actions-runner:sha256-6d0b2d80d80f143f77dcb676e50920100bbb547e39e883454d57f45ab8c31300
+FROM ghcr.io/actions/actions-runner:2.338.2
 
 USER root
 ARG DEBIAN_FRONTEND=noninteractive
