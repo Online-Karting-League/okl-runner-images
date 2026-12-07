@@ -14,7 +14,7 @@ on:
 concurrency: ${{ github.workflow }}-${{ github.ref }}
 
 env:
-  name: okl-ubuntu-runner-image
+  name: ubuntu
   registry: ghcr.io
 
 jobs:
@@ -37,7 +37,7 @@ jobs:
       - id: meta
         uses: docker/metadata-action@v6
         with:
-          images: ${{ env.registry }}/${{ github.repository }}
+          images: ${{ env.registry }}/${{ github.repository }}/${{ env.name }}
           tags: |
             type=ref,event=branch
             type=ref,event=pr
