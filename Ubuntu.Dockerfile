@@ -10,7 +10,7 @@
 # (Node, Python-Versionen, Java, .NET, Go, Ruby, Android ...), Browser,
 # Datenbanken. Die kommen per setup-*-Action oder als Service-Container.
 
-FROM ghcr.io/actions/actions-runner:2.338.2
+FROM ghcr.io/actions/actions-runner:2.339.0
 
 USER root
 ARG DEBIAN_FRONTEND=noninteractive
